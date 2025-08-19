@@ -1,0 +1,2 @@
+# shopifyapp
+shopifyapp deploy
